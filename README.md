@@ -1,2 +1,18 @@
-# ai-iot-smart-parking-framework
-AI- and IoT-enabled smart parking framework for accessible and inclusive urban mobility
+# AI- and IoT-Enabled Smart Parking Framework
+
+**KFUPM — Smart and Sustainable Cities · December 2025**
+
+A framework for accessible and inclusive urban mobility through smart parking.
+
+## Features
+- Real-time parking availability
+- Accessible-parking mode with ANPR-based verification
+- Booking flow with exit receipt
+- Predictive modeling of parking demand/availability
+- Admin dashboard for operations and monitoring
+
+## Focus areas
+AI · IoT · Predictive Modeling · Inclusive Mobility · Smart Cities
+
+---
+By [Rahaf Bajabaa](https://github.com/Rahaf-Abdullah9090)
